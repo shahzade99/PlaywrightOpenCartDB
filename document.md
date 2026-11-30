@@ -1,27 +1,27 @@
-1. Introduction
+**1. Introduction
 This guide walks you step by step through setting up a complete automated testing framework using Playwright and TypeScript, and using an AI coding agent to help generate configuration, utilities, and tests. It uses a demo project called OpenCart_Playwright as the running example, but the same approach can be adapted to other projects.
 
-2. Prerequisites (Manual Actions/Steps)
+**2. Prerequisites (Manual Actions/Steps)
 Before you start building the framework, install the following tools on your computer. Each one plays a specific role in the setup.
 
-3. Install
+**3. Install
 Node.js (latest) — https://nodejs.org/en — required to run Playwright and npm commands.
 Visual Studio Code (latest) — https://code.visualstudio.com/ — the code editor you'll use throughout this guide.
 Coding Agent — Claude Code / GitHub Copilot / CommandCode / OpenCode or any other AI coding agent. This is the AI assistant that will generate files for you whenever a step includes a prompt.
 Why this matters: Node.js is the engine that runs everything else in this guide, VS Code is where you'll view and edit files, and the coding agent is what turns the written prompts into real code.
 
-Install Playwright Using the VS Code Terminal
-Open a terminal inside VS Code:
+    Install Playwright Using the VS Code Terminal
+    Open a terminal inside VS Code:
 
-Terminal → New Terminal
+    Terminal → New Terminal
 
-Run:
+    Run:
 
-npm init playwright@latest
-This command downloads Playwright and walks you through a short setup wizard.
+    npm init playwright@latest
+    This command downloads Playwright and walks you through a short setup wizard.
 
 
-4. Commands — place inside env_setup.bat
+**4. Commands — place inside env_setup.bat
 npm install dotenv
 npm install @faker-js/faker
 npm install luxon
@@ -33,7 +33,7 @@ npx playwright install
 npm install mysql2
 
 
-5. Quick Reference — What Each Package Is For
+**5. Quick Reference — What Each Package Is For
 dotenv — loads settings from your .env file into your code.
 @faker-js/faker — generates realistic fake test data such as names, emails, and addresses.
 luxon — handles dates and times.
@@ -47,7 +47,7 @@ Run the env_setup.bat file from the terminal.
 
 Note: You only need to run env_setup.bat once per machine, or again later if new dependencies are added to the list.
 
-6. XAMPP and OpenCart Installation
+**6. XAMPP and OpenCart Installation
     1. download XAMPP Apache + MySQL+PHP+Perl https://apachefriends.org/download.html and install [deactivate UAC user access control if issue with running the XAMPP] && open Windows menu, run Xampp and start Apache and MySQL
     2. download opencart https://www.opencart.com/index.php?route=cms/download; extract teh zip file to a specific folder
     3. create database: Go to localhost/phpmyadmin => Click on New on left pane and give it a name and click on create button.
@@ -58,7 +58,7 @@ Note: You only need to run env_setup.bat once per machine, or again later if new
     8. FrontEnd Application: go to localhost/opencart/
     9. Once #7 is done, Myphp admin dashboard will show all the tables under created 'opencart' database, NOW Proceed with db Testing"
 
-7. Automate test cases
+**7. Automate test cases
      * Test Case: OpenCart UI + Admin + MySQL End-to-End Customer Registration Validation
  
         * Steps:
@@ -68,7 +68,7 @@ Note: You only need to run env_setup.bat once per machine, or again later if new
 
 
 
-8. GIT and Git hub
+**8. GIT and Git hub
     1. Initialize the directrory: git init
     2. register usernaem and email: git config --global user.name "abc" && git config --global user.email "abck@gmail.com"
     3. connect to the github repor: git remote add origin [link of github repo.git]
@@ -77,4 +77,4 @@ Note: You only need to run env_setup.bat once per machine, or again later if new
         * git add -A
         * git commit -m "comment"
         * git push -u origin master for the first push, git push afterwards
-    6. If branching error: git checkout [branchName] and then run #5            	
+    6. If branching error: git checkout [branchName] and then run #5            	**
