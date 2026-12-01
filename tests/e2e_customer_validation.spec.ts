@@ -8,7 +8,7 @@ import dotenv from 'dotenv';
 dotenv.config();
 
 
-  test("OpenCart Registration - UI+ Admin + DB Validation @e2e,@master", async({homePage,homePageAdmin}) => {
+  test("OpenCart Registration - UI+ Admin + DB Validation @e2e @master", async({homePage,homePageAdmin}) => {
 
     // fetching random registration details
     const {firstname,lastname,email,password} = Helper.getRegistrationDetails();
