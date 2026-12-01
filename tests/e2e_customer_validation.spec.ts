@@ -1,6 +1,5 @@
 
 import {test, expect} from '../fixtures/pageFixtures';
-import { HomePageAdmin } from '../pages/homePageAdmin';
 import { executeQuery } from '../utils/dBClient';
 import {Helper} from '../utils/helper';
 
@@ -9,7 +8,7 @@ import dotenv from 'dotenv';
 dotenv.config();
 
 
-  test('OpenCart Registration - UI+ Admin + DB Validation', async({homePage,homePageAdmin}) => {
+  test(`OpenCart Registration - UI+ Admin + DB Validation @test:e2e,@test:master`, async({homePage,homePageAdmin}) => {
 
     // fetching random registration details
     const {firstname,lastname,email,password} = Helper.getRegistrationDetails();

@@ -8,3 +8,8 @@ node_modules/
 /playwright/.auth/
 .env
 .github/
+allure-results.*.json
+custom-report.*.html
+report/index.html
+allure-results/
+custom-report/
