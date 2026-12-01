@@ -48,15 +48,15 @@ Run the env_setup.bat file from the terminal.
 Note: You only need to run env_setup.bat once per machine, or again later if new dependencies are added to the list.
 
 **6. XAMPP and OpenCart Installation
-1. download XAMPP Apache + MySQL+PHP+Perl https://apachefriends.org/download.html and install [deactivate UAC user access control if issue with running the XAMPP] && open Windows menu, run Xampp and start Apache and MySQL
-2. download opencart https://www.opencart.com/index.php?route=cms/download; extract teh zip file to a specific folder
-3. create database: Go to localhost/phpmyadmin => Click on New on left pane and give it a name and click on create button.
-4. Go to extracted opencart file > upload > copy all files and PASTE it to Cdrive =>XAMPP folder > htdocs > create folder opencart > paste it
-5. Go to localhost/opencart > continue > follow onpage instruction {if any page is missing then create new Text File it in the opencart folder of c drive Xampp}. Note: If you get GD and ZIP error, then open config next to Apache in XAMPP config.
-6. Go to C:// > XAMPP > htdocs > opencart and then delete install folder
-7. Admin Application localhost/opencart/admin/ && login using admin previlege && If you get notification then change Net path name from storage => storage_; admin to admin_
-8. FrontEnd Application: go to localhost/opencart/
-9. Once #7 is done, Myphp admin dashboard will show all the tables under created 'opencart' database, NOW Proceed with db Testing
+    1. download XAMPP Apache + MySQL+PHP+Perl https://apachefriends.org/download.html and install [deactivate UAC user access control if issue with running the XAMPP] && open Windows menu, run Xampp and start Apache and MySQL
+    2. download opencart https://www.opencart.com/index.php?route=cms/download; extract teh zip file to a specific folder
+    3. create database: Go to localhost/phpmyadmin => Click on New on left pane and give it a name and click on create button.
+    4. Go to extracted opencart file > upload > copy all files and PASTE it to Cdrive =>XAMPP folder > htdocs > create folder opencart > paste it
+    5. Go to localhost/opencart > continue > follow onpage instruction {if any page is missing then create new Text File it in the opencart folder of c drive Xampp}. Note: If you get GD and ZIP error, then open config next to Apache in XAMPP config.
+    6. Go to C:// > XAMPP > htdocs > opencart and then delete install folder
+    7. Admin Application localhost/opencart/admin/ && login using admin previlege && If you get notification then change Net path name from storage => storage_; admin to admin_
+    8. FrontEnd Application: go to localhost/opencart/
+    9. Once #7 is done, Myphp admin dashboard will show all the tables under created 'opencart' database, NOW Proceed with db Testing
 
 **7. Automate test cases
      * Test Case: OpenCart UI + Admin + MySQL End-to-End Customer Registration Validation
@@ -69,12 +69,12 @@ Note: You only need to run env_setup.bat once per machine, or again later if new
 
 
 **8. GIT and Git hub
-1. Initialize the directrory: git init
-2. register usernaem and email: git config --global user.name "abc" && git config --global user.email "abck@gmail.com"
-3. connect to the github repor: git remote add origin [link of github repo.git]
-4. Validate the setup: git config --list
-5. Code push and commminte
-    * git add -A
-    * git commit -m "comment"
-    * git push -u origin master for the first push, git push afterwards
-6. If branching error: git checkout [branchName] and then run #5            	**
+    1. Initialize the directrory: git init
+    2. register usernaem and email: git config --global user.name "abc" && git config --global user.email "abck@gmail.com"
+    3. connect to the github repor: git remote add origin [link of github repo.git]
+    4. Validate the setup: git config --list
+    5. Code push and commminte
+        * git add -A
+        * git commit -m "comment"
+        * git push -u origin master for the first push, git push afterwards
+    6. If branching error: git checkout [branchName] and then run #5            	**
