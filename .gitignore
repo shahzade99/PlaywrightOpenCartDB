@@ -10,6 +10,5 @@ node_modules/
 .github/
 allure-results.*.json
 custom-report.*.html
-report/index.html
 allure-results/
 custom-report/
