@@ -44,6 +44,8 @@ export default defineConfig({
   },
 
 
+  grep: /@master/,    //set by Shahzad
+
   /* Configure projects for major browsers */
   projects: [
     {
